@@ -332,7 +332,11 @@
 
 	<!-- Type casting operators MUST NOT have any space within and after the parentheses. -->
 	<rule ref="Squiz.WhiteSpace.CastSpacing" />
-	<rule ref="Generic.Formatting.NoSpaceAfterCast" />
+	<rule ref="Generic.Formatting.SpaceAfterCast">
+		<properties>
+			<property name="spacing" value="0" />
+		</properties>
+	</rule>
 
 	<!-- Enforces using shorthand cast operators, forbids use of unset and binary cast operators: (bool) instead of (boolean), (int) instead of (integer), (float) instead of (double) or (real). (binary) and (unset) are forbidden. -->
 	<rule ref="SlevomatCodingStandard.PHP.TypeCast" />
